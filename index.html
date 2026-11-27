@@ -886,6 +886,7 @@
       <li>Mentions (2025)</li>
       <li>SEOUL: Generated Landscape — 서울, 생성된 풍경 (PhotoBook) (2026)</li>
       <li>ARTBAM SEOUL 2026 장려상, AI 분야 (2026)</li>
+      <li>PKG 의뢰 아트워크 (발췌) — Commissioned Artwork for PKG (Excerpt) (2026)</li>
       <li>코비(Coby) × 유어예 — 스며들자 M/V, OPCD COLOR THE BEAT V2 (2026.07)</li>
       <li>토탈미술관 독일 P61 AI 해커톤 (2026)</li>
       <li>제33회 한국미술국제공모대전 우수상 (2026)</li>
@@ -1214,6 +1215,8 @@ const works = [
     note: '구매 가능 · Available for purchase', link: 'mailto:luvfulsun@gmail.com?subject=' + encodeURIComponent('포토북 《SEOUL: Generated Landscape》 구매 문의') },
   { title: 'ARTBAM SEOUL 2026 장려상 (AI 분야)',           year: '2026', file: '11 ARTBAM SEOUL 장려상_2026.jpg',                     type: 'image',
     alt: 'ARTBAM SEOUL 2026 장려상 상장. 작가명 유어예, 출품분야 AI 분야. 서울특별시 민간축제 지원사업, 사단법인 한국문화예술발전협회가 2026년 9월 13일 수여.' },
+  { title: 'PKG 의뢰 아트워크 (발췌) — Commissioned Artwork for PKG (Excerpt)', year: '2026', file: '12 PKG Commissioned Artwork_2026.jpg', video: '12 PKG Commissioned Artwork_2026.mp4',
+    alt: 'PKG 의뢰 아트워크 발췌 영상. 짙푸른 밤하늘과 남산타워 실루엣 위로 수많은 작은 이미지 조각이 모여 햄버거 형상을 이루며 떠 있는 장면.' },
   { title: '코비(Coby) × 유어예 — 스며들자 M/V (OPCD COLOR THE BEAT V2)', year: '2026.07', youtube: 'tHmdo1jaVWc' },
   { title: '토탈미술관 독일 P61 AI 해커톤',                year: '2026', youtube: 'X1VHoLKsTgA' },
   { title: '제33회 한국미술국제공모대전 우수상',              year: '2026', file: '10 한국미술국제공모대전 우수상_2026.jpg',              type: 'image',
@@ -1275,6 +1278,7 @@ const works = [
     } else {
       const path = 'portfolio/' + w.file;
       article.dataset.src = path;
+      if (w.video) article.dataset.video = 'portfolio/' + w.video;
       const img = document.createElement('img');
       img.src = path;
       img.alt = w.alt || w.title;
@@ -1282,7 +1286,7 @@ const works = [
       wrap.appendChild(img);
       const play = document.createElement('div');
       play.className = 'play';
-      play.innerHTML = '<span>View</span>';
+      play.innerHTML = w.video ? '<span>▶ Play</span>' : '<span>View</span>';
       wrap.appendChild(play);
     }
     article.appendChild(wrap);
@@ -1399,6 +1403,16 @@ const exhibitions = [
       iframe.allow = 'autoplay; encrypted-media; picture-in-picture';
       iframe.allowFullscreen = true;
       media.appendChild(iframe);
+    } else if (work.dataset.video) {
+      const video = document.createElement('video');
+      video.src = work.dataset.video;
+      video.poster = src;
+      video.autoplay = true;
+      video.loop = true;
+      video.muted = true;
+      video.playsInline = true;
+      video.controls = true;
+      media.appendChild(video);
     } else {
       const img = document.createElement('img');
       img.src = src;
