@@ -262,6 +262,7 @@
   }
   .about p strong { color: var(--ink); font-weight: 600; }
   .about p .nb { white-space: nowrap; }
+  .about p a { color: inherit; text-underline-offset: 3px; }
 
   .chars {
     display: flex;
@@ -815,7 +816,7 @@
         { "@type": "CollegeOrUniversity", "name": "연세대학교" },
         { "@type": "CollegeOrUniversity", "name": "건국대학교 실감 AX 융합대학원" }
       ],
-      "sameAs": ["https://instagram.com/yuayera", "https://blog.naver.com/pausenpages"]
+      "sameAs": ["https://instagram.com/yuayera", "https://blog.naver.com/pausenpages", "https://seditionart.com/users/261265"]
     }
   ]
 }
@@ -866,6 +867,7 @@
   <p class="reveal">유어예의 화면에서 깨진 픽셀은 실패의 흔적이 아니라, <strong>기계와 사람이 함께 남긴 기도의&nbsp;자국</strong>이다.</p>
   <p class="reveal">"나는 모든 것에 신성이 깃들어 있다고 믿는다. 알고리즘의 오류 안에도."</p>
   <p class="reveal">현재 건국대학교 실감 AX 융합대학원에서 생성형 AI 창작의 오류와 비예측성이 미학으로 전환되는 과정을 연구하고&nbsp;있다.</p>
+  <p class="reveal">디지털 아트 플랫폼 <a href="https://seditionart.com/users/261265" target="_blank" rel="noopener">Sedition</a>의 큐레이티드 작가(Curated&nbsp;Artist)로 활동하고&nbsp;있다.</p>
 
   <div class="chars reveal">
     <div class="char"><div class="glyph">遊</div><div class="meaning">Play</div></div>
@@ -887,6 +889,8 @@
       <li>SEOUL: Generated Landscape — 서울, 생성된 풍경 (PhotoBook) (2026)</li>
       <li>ARTBAM SEOUL 2026 장려상, AI 분야 (2026)</li>
       <li>PKG 의뢰 아트워크 (발췌) — Commissioned Artwork for PKG (Excerpt) (2026)</li>
+      <li>겹겹이 (Layer by Layer) — 김포 미디어파사드 상영회 (2026.11)</li>
+      <li>만물의 선 — Touch The Cube, 김포미디어아트센터 (2026.11)</li>
       <li>코비(Coby) × 유어예 — 스며들자 M/V, OPCD COLOR THE BEAT V2 (2026.07)</li>
       <li>토탈미술관 독일 P61 AI 해커톤 (2026)</li>
       <li>제33회 한국미술국제공모대전 우수상 (2026)</li>
@@ -1022,6 +1026,7 @@
   <a class="contact-mail" href="mailto:luvfulsun@gmail.com">luvfulsun@gmail.com</a>
   <a class="contact-insta" href="https://instagram.com/yuayera" target="_blank" rel="noopener">Instagram · @yuayera</a>
   <a class="contact-insta" href="https://blog.naver.com/pausenpages" target="_blank" rel="noopener">Blog · pausenpages</a>
+  <a class="contact-insta" href="https://seditionart.com/users/261265" target="_blank" rel="noopener">Sedition · Curated Artist ↗</a>
   <div class="copy">© 2026 Yu.A.Ye <span class="dot">●</span> Seoul <span class="dot">●</span> 遊於藝</div>
 </footer>
 
@@ -1234,6 +1239,10 @@ const works = [
     alt: 'ARTBAM SEOUL 2026 장려상 상장. 작가명 유어예, 출품분야 AI 분야. 서울특별시 민간축제 지원사업, 사단법인 한국문화예술발전협회가 2026년 9월 13일 수여.' },
   { title: 'PKG 의뢰 아트워크 (발췌) — Commissioned Artwork for PKG (Excerpt)', year: '2026', file: '12 PKG Commissioned Artwork_2026.jpg', video: '12 PKG Commissioned Artwork_2026.mp4',
     alt: 'PKG 의뢰 아트워크 발췌 영상. 짙푸른 밤하늘과 남산타워 실루엣 위로 수많은 작은 이미지 조각이 모여 햄버거 형상을 이루며 떠 있는 장면.' },
+  { title: '겹겹이 (Layer by Layer) — 김포 미디어파사드 상영회', year: '2026.11', youtube: 'ah1NBh9muQA',
+    alt: '〈겹겹이 Layer by Layer〉 영상. 종이 콜라주 질감의 색색 들판과 푸른 물길이 도시로 이어지는 김포 풍경.' },
+  { title: '만물의 선 — Touch The Cube (김포미디어아트센터)', year: '2026.11', youtube: 'fZS5CDO8ts4',
+    alt: '〈만물의 선〉 몰입형 프로젝션 영상. 파스텔 톤 단청 꽃문양 격자와 소나무·구름이 벽면 가득 투사된 공간.' },
   { title: '코비(Coby) × 유어예 — 스며들자 M/V (OPCD COLOR THE BEAT V2)', year: '2026.07', youtube: 'tHmdo1jaVWc' },
   { title: '토탈미술관 독일 P61 AI 해커톤',                year: '2026', youtube: 'X1VHoLKsTgA' },
   { title: '제33회 한국미술국제공모대전 우수상',              year: '2026', file: '10 한국미술국제공모대전 우수상_2026.jpg',              type: 'image',
